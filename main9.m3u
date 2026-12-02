@@ -1,7 +1,27 @@
 #EXTM3U
 //Movies
-#EXTINF:-1 tvg-id="341013" tvg-name="Atomic Blonde" tvg-logo="https://media.themoviedb.org/t/p/w780/kV9R5h0Yct1kR8Hf8sJ1nX0Vz4x.jpg" tvg-vtt="" tvg-server="[Hubcloud 5.5GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/oldcjq3qmenipvx" tvg-trailer="" group-title="Hollywood Movies",Atomic Blonde
-
+#EXTINF:-1 tvg-id="517088" tvg-name="Being the Ricardos" tvg-logo="https://media.themoviedb.org/t/p/w780/oztBLWdRk5gApYmNdADXvXkLT5m.jpg" tvg-vtt="" tvg-server="[Hubcloud 4K 14GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/h0opi2qhoh0h5hs" tvg-trailer="" group-title="Hollywood Movies",Being the Ricardos
+https://share.deepstorage.dev/7714679317170487936/Being.the.Ricardos.2021.1080p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv
+#EXTINF:-1 tvg-id="9401" tvg-name="2 Days in the Valley" tvg-logo="https://media.themoviedb.org/t/p/w780/dKmOINYPpg2W8SMRicnFdusqk1x.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",2 Days in the Valley
+https://share.deepstorage.dev/7714678574141145912/2.Days.In.The.Valley.1996.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4
+#EXTINF:-1 tvg-id="1715" tvg-name="The Cider House Rules" tvg-logo="https://media.themoviedb.org/t/p/w780/qAECAgqjSFRVZzEEGbFAZqZNiDh.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",The Cider House Rules
+https://share.deepstorage.dev/7714676817499521136/The_Cider_House_Rules_1999_1080p_BluRay_x265_10bit_AAC_5_1_ENG%2BGER.mkv
+#EXTINF:-1 tvg-id="1813" tvg-name="The Devil's Advocate" tvg-logo="https://media.themoviedb.org/t/p/w780/5ZzBGpxy55OQzHxKVY11IpY6a0o.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",The Devil's Advocate
+https://share.deepstorage.dev/7714675808182206780/The%20Devil%27s%20Advocate%201997%20Unrated%201080p%20BluRay%20English%20ESubs%20-%20MoviesMod.Vip.mkv
+#EXTINF:-1 tvg-id="2155" tvg-name="Reindeer Games" tvg-logo="https://media.themoviedb.org/t/p/w780/8y1PedfYWllJVoBbkt9KWLY155v.jpg" tvg-vtt="" tvg-server="[Hubcloud HEVC 2.4GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/cpowiq5pi9jl2wi" tvg-trailer="" group-title="Hollywood Movies",Reindeer Games
+https://share.deepstorage.dev/7714674300648686156/Reindeer.Games.2000.DC.1080p.BluRay.Hindi.English.ESub.x264.mkv
+#EXTINF:-1 tvg-id="18804" tvg-name="Head in the Clouds" tvg-logo="https://media.themoviedb.org/t/p/w780/7hife90EykgFaJ6KPY1DX8y7DVD.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",Head in the Clouds
+https://share.deepstorage.dev/7714673682173395260/Head_in_the_Clouds_%282004%29_%281080p_x265_10bit_Tigole%29.mkv
+#EXTINF:-1 tvg-id="12165" tvg-name="The Burning Plain" tvg-logo="https://media.themoviedb.org/t/p/w780/lZlChM3LmOLUCQCfnbaf2dQKe9J.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",The Burning Plain
+https://share.deepstorage.dev/7714672917669216260/The.Burning.Plain.2008.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D.mp4
+#EXTINF:-1 tvg-id="57157" tvg-name="Young Adult" tvg-logo="https://media.themoviedb.org/t/p/w780/4tGMz5xUs9sk8X9B28G6UalHK1d.jpg" tvg-vtt="" tvg-server="[Hubcloud 11GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/jucvnmqfq7hhfcq" tvg-trailer="" group-title="Hollywood Movies",Young Adult
+https://share.deepstorage.dev/7714664916145144324/Young%20Adult%202011%20BluRay%201080p%20Hindi%20English%20DD%205.1%20x264%20ESub.mkv
+#EXTINF:-1 tvg-id="70981" tvg-name="Prometheus" tvg-logo="https://media.themoviedb.org/t/p/w780/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",Prometheus
+https://share.deepstorage.dev/7714664052856717688/Prometheus.2012.1080p.BluRay.Hindi.English.DD5.1.x264.ESubs.mkv
+#EXTINF:-1 tvg-id="287904" tvg-name="The Last Face" tvg-logo="https://media.themoviedb.org/t/p/w780/egOM3BJgA44fR6YdiQJD51iQ4On.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",The Last Face
+https://share.deepstorage.dev/7714671302761513180/The.Last.Face.2016.1080p.BluRay.x264-%5BYTS.AG%5D.mp4
+#EXTINF:-1 tvg-id="341013" tvg-name="Atomic Blonde" tvg-logo="https://media.themoviedb.org/t/p/w780/kV9R5h0Yct1kR8Hf8sJ1nX0Vz4x.jpg" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=https://share.deepstorage.dev/f46734e048a5184f76cbd53e5b559727/Atomic%20Blonde.2017.10.jpg&w=320&h=180&r=210&c=5&interval=10" tvg-server="[Hubcloud 5.5GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/oldcjq3qmenipvx" tvg-trailer="" group-title="Hollywood Movies",Atomic Blonde //https://qu.ax/yTFRe.jpg
+https://share.deepstorage.dev/7714641572997890132/Atomic%20Blonde%20%282017%29%201080p%2010bit%20BluRay%20HEVC%20x265%20%5BHindi%20RM%20AMZN%20DDP%205.1%20640kbps%20%2B%20English%20DD%205.1%5D%20ESub-%28imSamirOFFICIAL-4kHdHub%29.mkv
 #EXTINF:-1 tvg-id="340022" tvg-name="Gringo" tvg-logo="https://media.themoviedb.org/t/p/w780/dxeVPklFwng2IowqRPNI4od6aXv.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",Gringo
 https://share.deepstorage.dev/7714640632400052252/Gringo.2018.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv
 #EXTINF:-1 tvg-id="1137888" tvg-name="The Man with the Bag" tvg-logo="https://media.themoviedb.org/t/p/w780/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg" tvg-vtt="" tvg-server="" tvg-trailer="" group-title="Hollywood Movies",The Man with the Bag
