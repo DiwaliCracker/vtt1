@@ -1,6 +1,12 @@
 #EXTM3U
 //Movies
 
+#EXTINF:-1 tvg-id="1322273" tvg-name="Aakasamlo Oka Tara" tvg-logo="https://media.themoviedb.org/t/p/w780/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg" tvg-trailer="" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=.jpg&w=320&h=180&r=250&c=5&interval=10" tvg-server="[Hubcloud 20GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/09zy2tcyl2gljze,[Hubcloud 9GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/1wl43v5642lgmao,[Hubcloud 4GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/daknzpe3wfaghg1" group-title="Netflix India",Aakasamlo Oka Tara
+[1080p]https://cdn.pixeldrain.eu.cc/kYBPa7en
+#EXTINF:-1 tvg-id="1395627" tvg-name="Vrushakarma" tvg-logo="https://media.themoviedb.org/t/p/w780/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg" tvg-trailer="" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=.jpg&w=320&h=180&r=250&c=5&interval=10" tvg-server="[Hubcloud ]https://hubext.onrender.com/?url=,[Hubcloud 12GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/9hsudou04chf9r0,[Hubcloud 4GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/01ywvrrsun8f7ei" group-title="ZEE5",Vrushakarma
+[1080p]https://cdn.pixeldrain.eu.cc/BBq949oi
+#EXTINF:-1 tvg-id="1179380" tvg-name="Cosmic Samson" tvg-logo="https://media.themoviedb.org/t/p/w780/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg" tvg-trailer="" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=.jpg&w=320&h=180&r=250&c=5&interval=10" tvg-server="[Hubcloud 17GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/frkrqu7s3kocbno,[Hubcloud 7GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/u8n4rfyyiq8kh5s,[Hubcloud 4GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/kz573vn00xz9vzn" group-title="Netflix India",Cosmic Samson
+[1080p]https://cdn.pixeldrain.eu.cc/kfWcFzsa
 #EXTINF:-1 tvg-id="1003596" tvg-name="Avengers: Doomsday" tvg-logo="https://media.themoviedb.org/t/p/w780/jzPwsojjFStf5lR5Nm07w2hH56G.jpg" tvg-trailer="https://hugh.cdn.rumble.cloud/video/fww1/60/s8/2/Q/f/8/H/Qf8HA.haa.mp4" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=.jpg&w=320&h=180&r=250&c=5&interval=10" tvg-server="[Hubcloud ]https://hubext.onrender.com/?url=,[Hubcloud ]https://hubext.onrender.com/?url=,[Hubcloud HDTC 4GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/kjwkajckiwisbqk" group-title="Hollywood Movies",Avengers: Doomsday
 [1080p]https://cdn.pixeldrain.eu.cc/rVRv2w4e
 #EXTINF:-1 tvg-id="1170608" tvg-name="Dune: Part Three" tvg-logo="https://media.themoviedb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg" tvg-trailer="https://hugh.cdn.rumble.cloud/video/fww1/87/s8/2/O/b/B/f/ObBfB.haa.mp4" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=.jpg&w=320&h=180&r=250&c=5&interval=10" tvg-server="[Hubcloud ]https://hubext.onrender.com/?url=,[Hubcloud ]https://hubext.onrender.com/?url=,[Hubcloud HDTC 7GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/w1brssbtokbnkxg" group-title="Hollywood Movies",Dune: Part Three
@@ -645,7 +651,7 @@ https://cdn.pixeldrain.eu.cc/LH775e9G
 https://cdn.pixeldrain.eu.cc/2Emv8qHQ
 #EXTINF:-1 tvg-id="1813677" tvg-name="Love Story Abhimanyu Ki" tvg-logo="" group-title="Bollywood Movies",Love Story Abhimanyu Ki
 https://cdn.pixeldrain.eu.cc/8SBfYSLn
-#EXTINF:-1 tvg-id="1202167" tvg-name="Nakhrewaalii" tvg-trailer="https://hlsplayer4.onrender.com/player.html?file=https://hugh.cdn.rumble.cloud/video/fww1/67/s8/2/u/c/5/6/uc56A.haa.mp4" tvg-logo="https://media.themoviedb.org/t/p/w780/oC8kSyOdioegcXl8OfcG6uctyK2.jpg" group-title="Bollywood Movies",Nakhrewaalii
+#EXTINF:-1 tvg-id="1202167" tvg-name="Nakhrewaalii" tvg-trailer="https://hugh.cdn.rumble.cloud/video/fww1/67/s8/2/u/c/5/6/uc56A.haa.mp4" tvg-trailer="" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=.jpg&w=320&h=180&r=250&c=5&interval=10" tvg-server="[Hubcloud 15GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/2skxrgt3xsj1s12,[Hubcloud 5GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/0gz3cr4rm7fx0gu,[Hubcloud 3GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/8hok2cwflrli8e9" tvg-logo="https://media.themoviedb.org/t/p/w780/oC8kSyOdioegcXl8OfcG6uctyK2.jpg" group-title="Bollywood Movies",Nakhrewaalii
 https://cdn.pixeldrain.eu.cc/ZqUt5SaB
 #EXTINF:-1 tvg-id="1774407" tvg-name="Beauty from Surrender" tvg-trailer="https://hlsplayer4.onrender.com/player.html?file=https://file.garden/auZGaPoyIlevjCY8/Studio/Adult/SPZ/SPZ.JR.Pornstar.Love.Preview.mp4" tvg-logo="https://media.themoviedb.org/t/p/w780/pDkoZOT80i8PCqK00TqIhA3Zxnq.jpg" group-title="Hollywood Movies",Beauty from Surrender
 https://cdn.pixeldrain.eu.cc/yDaQH6mB
@@ -991,8 +997,8 @@ https://cdn.pixeldrain.eu.cc/RBsVV9EE
 https://cdn.pixeldrain.eu.cc/wRi7kVhy
 #EXTINF:-1 tvg-id="1757305" tvg-name="Harudu" tvg-vtt="" tvg-logo="https://media.themoviedb.org/t/p/w780/2C9VFBSIGDcATC96MxHo2P60esl.jpg" group-title="Aha",Harudu
 https://cdn.pixeldrain.eu.cc/F6rydc2a
-#EXTINF:-1 tvg-id="1475799" tvg-name="Haiwaan" tvg-vtt="" tvg-logo="https://media.themoviedb.org/t/p/w780/3hvuuvYcvlhOuq6Gax2siAxoiJ5.jpg" group-title="Bollywood Movies",Haiwaan
-https://cb2845a9128677553d9c80d036ce7c5a.r2.cloudflarestorage.com/hub/c78ccb8b22d936878870713b7d2eb0a6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=9be78e60983e5c8042baf5ebd2d45d9b%2F20260911%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260911T143826Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.HQ-Rip.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=c420253056bd56cf088d8b62c446155acc6e5648d1a17f644c9b8b9652bd5eb5
+#EXTINF:-1 tvg-id="1475799" tvg-name="Haiwaan"  tvg-trailer="" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=.jpg&w=320&h=180&r=250&c=5&interval=10" tvg-server="[Hubcloud 12GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/wk0r7un74th50ti,[Hubcloud 6GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/l30utl0ppl6ncyq,[Hubcloud 3GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/v4r1qa04g89rpbj" tvg-logo="https://media.themoviedb.org/t/p/w780/3hvuuvYcvlhOuq6Gax2siAxoiJ5.jpg" group-title="Bollywood Movies",Haiwaan
+[1080p]https://cdn.pixeldrain.eu.cc/Ztcaz9h1
 #EXTINF:-1 tvg-id="1763900" tvg-name="Cocaine" tvg-vtt="" tvg-logo="https://media.themoviedb.org/t/p/w780/zHFZkkes8BpHt4p3IRLUSjRVvrW.jpg" group-title="JioHotstar",Cocaine
 https://cdn.pixeldrain.eu.cc/C9XYB6Q6
 #EXTINF:-1 tvg-id="1602830" tvg-name="Maharaja Hostel" tvg-vtt="" tvg-logo="https://media.themoviedb.org/t/p/w780/b7k2NhmlnMMRup94QbbCfBuct05.jpg" group-title="Prime Video India",Maharaja Hostel
@@ -4212,12 +4218,12 @@ https://cdn.pixeldrain.eu.cc/DahpVjny
 https://cdn.pixeldrain.eu.cc/PEwtzNMc
 #EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" tvg-vtt="https://vttgen.diwalicracker8.workers.dev/vttgen.vtt?img1=https://qu.ax/GoN1j.jpg&w=320&h=180&r=150&c=5&interval=10" tvg-server="[Hubcloud 2.5GB]https://hubext.onrender.com/?url=" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="17",MTV Roadies - S21E17
 [1080p]https://cdn.pixeldrain.eu.cc/mv72nydh
-#EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" tvg-vtt="" tvg-server="[Hubcloud 2.5GB]https://hubext.onrender.com/?url=" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="1",MTV Roadies - S21E1
-
-#EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" tvg-vtt="" tvg-server="[Hubcloud 2.5GB]https://hubext.onrender.com/?url=" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="1",MTV Roadies - S21E1
-
-#EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" tvg-vtt="" tvg-server="[Hubcloud 2.5GB]https://hubext.onrender.com/?url=" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="1",MTV Roadies - S21E1
-
+#EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" tvg-vtt="" tvg-server="[Hubcloud 2.5GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/myndgpdmdy6emmp" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="1",MTV Roadies - S21E1
+[1080p]https://cdn.pixeldrain.eu.cc/dtasK6nb
+#EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" tvg-vtt="" tvg-server="[Hubcloud 2.5GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/1ipegles0o0wenz" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="1",MTV Roadies - S21E1
+[1080p]https://cdn.pixeldrain.eu.cc/j6s8KRke
+#EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" tvg-vtt="" tvg-server="[Hubcloud 2.5GB]https://hubext.onrender.com/?url=https://hubcloud.mov/drive/6xdrms6kkpx11da" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="1",MTV Roadies - S21E1
+[1080p]https://cdn.pixeldrain.eu.cc/7BQ4AmSi
 #EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" tvg-vtt="" tvg-server="[Hubcloud 2.5GB]https://hubext.onrender.com/?url=" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="1",MTV Roadies - S21E1
 
 #EXTINF:-1 tvg-id="8426" tvg-name="MTV Roadies" tvg-logo="" group-title="JioHotstar" series-name="MTV Roadies" season="21" episode="1",MTV Roadies - S21E1
